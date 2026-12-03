@@ -1,0 +1,245 @@
+{
+  "dataset": {
+    "rows": 1000,
+    "missing_values": 0,
+    "duplicate_ids": 0,
+    "marks_in_range": true,
+    "cgpa_in_range": true,
+    "class_distribution": {
+      "Artificial Intelligence": 274,
+      "Software Engineering": 267,
+      "Data Science": 231,
+      "Cyber Security": 228
+    }
+  },
+  "decision_tree": {
+    "test_accuracy": 0.71,
+    "train_accuracy": 0.79125,
+    "baseline_majority_accuracy": 0.275,
+    "top3_accuracy": 0.945,
+    "macro_precision": 0.7171347502349454,
+    "macro_recall": 0.7099504064434335,
+    "macro_f1": 0.708504512778558,
+    "per_class": {
+      "Artificial Intelligence": {
+        "precision": 0.7169811320754716,
+        "recall": 0.6909090909090909,
+        "f1": 0.7037037037037037,
+        "support": 55
+      },
+      "Cyber Security": {
+        "precision": 0.7777777777777778,
+        "recall": 0.6086956521739131,
+        "f1": 0.6829268292682927,
+        "support": 46
+      },
+      "Data Science": {
+        "precision": 0.6379310344827587,
+        "recall": 0.8043478260869565,
+        "f1": 0.7115384615384616,
+        "support": 46
+      },
+      "Software Engineering": {
+        "precision": 0.7358490566037735,
+        "recall": 0.7358490566037735,
+        "f1": 0.7358490566037735,
+        "support": 53
+      }
+    },
+    "confusion_matrix": [
+      [
+        38,
+        2,
+        10,
+        5
+      ],
+      [
+        6,
+        28,
+        7,
+        5
+      ],
+      [
+        5,
+        0,
+        37,
+        4
+      ],
+      [
+        4,
+        6,
+        4,
+        39
+      ]
+    ],
+    "classes": [
+      "Artificial Intelligence",
+      "Cyber Security",
+      "Data Science",
+      "Software Engineering"
+    ],
+    "cv_best_macro_f1": 0.7433186721177687,
+    "best_params": {
+      "criterion": "entropy",
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "train_size": 800,
+    "test_size": 200,
+    "tree_depth": 5,
+    "tree_leaves": 24,
+    "feature_importance": {
+      "interest_Software Development": 0.2857781547038914,
+      "interest_AI & Machine Learning": 0.240497767475107,
+      "interest_Data Analysis": 0.15815601358597187,
+      "networking_marks": 0.1467674242918637,
+      "database_marks": 0.04902644855663764,
+      "programming_marks": 0.028260437312902745,
+      "skill_SQL & Database Design": 0.028117992286773613,
+      "mathematics_marks": 0.026603824736804494,
+      "skill_Cyber Security Basics": 0.02640904275818724,
+      "skill_Web Development": 0.010382894291860217
+    }
+  },
+  "kmeans": {
+    "k": 5,
+    "silhouette": 0.1812649796451315,
+    "inertia": 5216.548026833018,
+    "elbow": [
+      {
+        "k": 2,
+        "inertia": 7385.571084860037,
+        "silhouette": 0.1838868763624991
+      },
+      {
+        "k": 3,
+        "inertia": 6569.137035541709,
+        "silhouette": 0.14857813318015417
+      },
+      {
+        "k": 4,
+        "inertia": 5783.480250177683,
+        "silhouette": 0.1692043428218959
+      },
+      {
+        "k": 5,
+        "inertia": 5216.548026833018,
+        "silhouette": 0.1812649796451315
+      },
+      {
+        "k": 6,
+        "inertia": 4884.483095420855,
+        "silhouette": 0.1697982373914169
+      },
+      {
+        "k": 7,
+        "inertia": 4725.370579471758,
+        "silhouette": 0.14918664786068406
+      },
+      {
+        "k": 8,
+        "inertia": 4594.820597405487,
+        "silhouette": 0.1460437184107384
+      }
+    ],
+    "clusters": [
+      {
+        "id": 0,
+        "name": "Developing foundations: balanced across subjects",
+        "size": 122,
+        "share": 0.122,
+        "mean_profile": {
+          "cgpa": 2.055655737704918,
+          "programming_marks": 53.885245901639344,
+          "mathematics_marks": 51.295081967213115,
+          "database_marks": 53.040983606557376,
+          "networking_marks": 52.032786885245905,
+          "programming_skills": 0.48360655737704916,
+          "mathematics_skills": 0.45901639344262296,
+          "database_skills": 0.48360655737704916,
+          "networking_skills": 0.5245901639344263
+        },
+        "typical_specialization": "Data Science",
+        "typical_share": 0.2786885245901639
+      },
+      {
+        "id": 1,
+        "name": "Mid-range profile: strong in Mathematics & Programming",
+        "size": 250,
+        "share": 0.25,
+        "mean_profile": {
+          "cgpa": 2.82416,
+          "programming_marks": 80.04,
+          "mathematics_marks": 77.632,
+          "database_marks": 62.268,
+          "networking_marks": 60.448,
+          "programming_skills": 0.844,
+          "mathematics_skills": 1.396,
+          "database_skills": 0.328,
+          "networking_skills": 0.464
+        },
+        "typical_specialization": "Artificial Intelligence",
+        "typical_share": 0.612
+      },
+      {
+        "id": 2,
+        "name": "Mid-range profile: strong in Networking",
+        "size": 189,
+        "share": 0.189,
+        "mean_profile": {
+          "cgpa": 2.638359788359789,
+          "programming_marks": 62.83068783068783,
+          "mathematics_marks": 59.03174603174603,
+          "database_marks": 61.857142857142854,
+          "networking_marks": 80.43386243386243,
+          "programming_skills": 0.3968253968253968,
+          "mathematics_skills": 0.3862433862433862,
+          "database_skills": 0.4021164021164021,
+          "networking_skills": 1.439153439153439
+        },
+        "typical_specialization": "Cyber Security",
+        "typical_share": 0.708994708994709
+      },
+      {
+        "id": 3,
+        "name": "Mid-range profile: strong in Programming & Database",
+        "size": 204,
+        "share": 0.204,
+        "mean_profile": {
+          "cgpa": 2.7552450980392154,
+          "programming_marks": 80.58333333333333,
+          "mathematics_marks": 63.93627450980392,
+          "database_marks": 72.19117647058823,
+          "networking_marks": 60.529411764705884,
+          "programming_skills": 1.5637254901960784,
+          "mathematics_skills": 0.31862745098039214,
+          "database_skills": 0.8235294117647058,
+          "networking_skills": 0.45588235294117646
+        },
+        "typical_specialization": "Software Engineering",
+        "typical_share": 0.5882352941176471
+      },
+      {
+        "id": 4,
+        "name": "Mid-range profile: strong in Database",
+        "size": 235,
+        "share": 0.235,
+        "mean_profile": {
+          "cgpa": 2.7455744680851066,
+          "programming_marks": 65.52340425531915,
+          "mathematics_marks": 66.35744680851064,
+          "database_marks": 79.04255319148936,
+          "networking_marks": 61.39574468085107,
+          "programming_skills": 0.3148936170212766,
+          "mathematics_skills": 0.7957446808510639,
+          "database_skills": 1.2936170212765958,
+          "networking_skills": 0.35319148936170214
+        },
+        "typical_specialization": "Data Science",
+        "typical_share": 0.5872340425531914
+      }
+    ]
+  },
+  "seed": 42,
+  "note": "Synthetic dataset. Metrics demonstrate the method, not real-world accuracy."
+}
